@@ -88,8 +88,8 @@ function playGame(playerMove) {
 
     updateScoreElement();
     document.querySelector('.js-result').innerHTML = result;
-    document.querySelector('.js-moves').innerHTML = ` You <img src="images/${playerMove}.png" alt="${playerMove}" class="move-icon">
-        <img src="images/${computerMove}.png" alt="${computerMove}" class="move-icon"> Computer
+    document.querySelector('.js-moves').innerHTML = ` You <img src="${playerMove}.png" alt="${playerMove}" class="move-icon">
+        <img src="${computerMove}.png" alt="${computerMove}" class="move-icon"> Computer
     `;
 }
 function updateScoreElement() {
